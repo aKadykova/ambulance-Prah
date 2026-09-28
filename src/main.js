@@ -26,17 +26,17 @@ document.querySelector('#app').innerHTML = `
 
   <main id="top">
     <section class="hero">
-      <div class="hero-art"><img src="public/budova.jpg" alt="MUDr. Marta Lendlová" /></div>
+      <div class="hero-art"><img src="/budova.jpg" alt="MUDr. Marta Lendlová" /></div>
       <div class="hero-copy">
         <h1>Pomáháme Vám překročit práh ke zdraví.</h1>
         <div class="hero-meta">
-      <img class="hero-logo" src="/prah-logo.png" alt="Práh logo" />
-      <p class="hero-attribution">
-        <a href="https://www.prahjm.cz" target="_blank" rel="noopener noreferrer">
-          Práh jižní Morava, z.ú. (www.prahjm.cz)
-        </a>
-      </p>
-    </div>
+          <img class="hero-logo" src="/prah-logo.png" alt="Práh logo" />
+          <p class="hero-attribution">
+            <a href="https://www.prahjm.cz" target="_blank" rel="noopener noreferrer">
+              Práh jižní Morava, z.ú. (www.prahjm.cz)
+            </a>
+          </p>
+        </div>
         <p class="hero-support">Práh jižní Morava, z.ú. podporuje lidi s duševním onemocněním při začleňování se do běžného života v Jihomoravském kraji již více než 25 let.</p>
       </div>
     </section>
@@ -236,8 +236,7 @@ if (contactForm) {
     };
 
     try {
-      // Вказано повну адресу локального сервера Node.js
-      const response = await fetch('http://localhost:3000/api/contact', {
+      const response = await fetch('/api/contact', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
