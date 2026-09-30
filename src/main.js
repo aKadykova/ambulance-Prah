@@ -26,7 +26,7 @@ document.querySelector('#app').innerHTML = `
 
   <main id="top">
     <section class="hero">
-      <div class="hero-art"><img src="/budova.jpg" alt="MUDr. Marta Lendlová" /></div>
+      <div class="hero-art"><img src="/47335.jpg" alt="MUDr. Marta Lendlová" /></div>
       <div class="hero-copy">
         <h1>Pomáháme Vám překročit práh ke zdraví.</h1>
         <div class="hero-meta">
@@ -86,7 +86,7 @@ document.querySelector('#app').innerHTML = `
         </div>
       </div>
 
-      <div class="map-wrapper" style="-webkit-filter: grayscale(100%), contrast(80%); filter: grayscale(100%) contrast(80%);">
+      <div class="map-wrapper" style="-webkit-filter: grayscale(100%), contrast(100%); filter: grayscale(100%) contrast(100%);">
         <iframe 
           class="map-section" 
           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2609.5685210672664!2d16.656005999999998!3d49.1518162!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4712eab3e936e5d7%3A0xc424b61f4a5ebdfe!2zUHLDoWggamnFvm7DrSBNb3JhdmEsIHouw7ou!5e0!3m2!1suk!2scz!4v1790327260006!5m2!1suk!2scz" 
