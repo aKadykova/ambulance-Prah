@@ -511,7 +511,7 @@ h1 em, h2 em { color: var(--ink-soft); font-style: italic; }
 .form-status {
   text-align: center;
   font-family: var(--sans);
-  font-size: 14px;
+  font-size: 17px;
   margin-top: 10px;
 }
 

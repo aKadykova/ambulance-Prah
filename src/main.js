@@ -223,6 +223,18 @@ if (contactForm) {
     const statusDiv = document.getElementById('formStatus');
     const btn = document.getElementById('submitBtn');
 
+    const emailInput = document.getElementById('email');
+    const emailValue = emailInput.value.trim().toLowerCase();
+
+    const hasAtSymbol = emailValue.includes('@');
+    const hasValidEnding = emailValue.endsWith('.com') || emailValue.endsWith('.cz');
+
+    if (!hasAtSymbol || !hasValidEnding) {
+      statusDiv.textContent = 'Zadejte platný email obsahující @ a končící na .com nebo .cz';
+      statusDiv.className = 'form-status error';
+      return; 
+    }
+
     btn.disabled = true;
     statusDiv.textContent = 'Odesílám...';
     statusDiv.className = 'form-status';
@@ -231,7 +243,7 @@ if (contactForm) {
       surname: document.getElementById('surname').value,
       firstname: document.getElementById('firstname').value,
       phone: document.getElementById('phone').value,
-      email: document.getElementById('email').value,
+      email: emailValue,
       message: document.getElementById('message').value
     };
 
