@@ -353,7 +353,7 @@ h1 em, h2 em { color: var(--ink-soft); font-style: italic; }
 .hours-title { align-items: center; background: #006BB3; color: #fff; display: flex; font: 400 clamp(42px, 4vw, 64px)/1 var(--serif); justify-content: center; margin: 0; min-height: 150px; }
 .hours-grid { align-items: stretch; background: #fff; display: grid; grid-template-columns: 46% 54%; margin: 0; max-width: none; min-height: 560px; }
 .hours-image { 
-  background: linear-gradient(rgba(219,234,243,.55), rgba(219,234,243,.55)), url('/hours-background.jpg') center/cover; min-height: 560px;  }
+  background: linear-gradient(rgba(219,234,243,.55), rgba(219,234,243,.55)), url('/hours-background.png') center/cover; min-height: 560px;  }
 .schedule { align-self: center; background: var(--peach); color: #1c3a4a; margin-left: -14%; padding: 72px 48px; position: relative; width: 114%; z-index: 1; }
 .schedule div { align-items: center; display: grid; gap: 24px; grid-template-columns: 1.15fr 1fr 1fr; padding: 10px 0; }
 .schedule span, .schedule strong { font: 22px var(--serif); font-weight: 400; }

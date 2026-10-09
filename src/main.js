@@ -26,7 +26,7 @@ document.querySelector('#app').innerHTML = `
 
   <main id="top">
     <section class="hero">
-      <div class="hero-art"><img src="/47335.jpg" alt="MUDr. Marta Lendlová" /></div>
+      <div class="hero-art"><img src="/budova.png" alt="MUDr. Marta Lendlová" /></div>
       <div class="hero-copy">
         <h1>Pomáháme Vám překročit práh ke zdraví.</h1>
         <div class="hero-meta">
@@ -37,7 +37,7 @@ document.querySelector('#app').innerHTML = `
             </a>
           </p>
         </div>
-        <p class="hero-support">Práh jižní Morava, z.ú. podporuje lidi s duševním onemocněním při začleňování se do běžného života v Jihomoravském kraji již více než 25 let.</p>
+        <p class="hero-support">Práh jižní Morava, z.ú. podporuje lidi s psychickými potížemi při zvládání jejich obtíží již více než 25 let. Chceme pomoci i Vám.</p>
       </div>
     </section>
 
@@ -89,7 +89,7 @@ document.querySelector('#app').innerHTML = `
       <div class="map-wrapper" style="-webkit-filter: grayscale(100%), contrast(100%); filter: grayscale(100%) contrast(100%);">
         <iframe 
           class="map-section" 
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2609.5685210672664!2d16.656005999999998!3d49.1518162!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4712eab3e936e5d7%3A0xc424b61f4a5ebdfe!2zUHLDoWggamnFvm7DrSBNb3JhdmEsIHouw7ou!5e0!3m2!1suk!2scz!4v1790327260006!5m2!1suk!2scz" 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2609.5685225751813!2d16.653431076672387!3d49.15181617137346!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4712eab3e936e5d7%3A0xc424b61f4a5ebdfe!2zUHLDoWggamnFvm7DrSBNb3JhdmEsIHouw7ou!5e0!3m2!1scs!2suk!4v1791542018781!5m2!1scs!2suk" 
           width="100%" 
           height="380" 
           style="border:0;" 
@@ -139,7 +139,7 @@ document.querySelector('#app').innerHTML = `
             </div>
 
             <div class="form-group textarea-group">
-              <textarea id="message" name="message" placeholder="Tady napište ..." rows="4" required></textarea>
+              <textarea id="message" name="message" placeholder="Napište nám" rows="4" required></textarea>
             </div>
 
             <div class="form-submit">
