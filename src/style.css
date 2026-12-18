@@ -522,10 +522,12 @@ h1 em, h2 em { color: var(--ink-soft); font-style: italic; }
 .contact-form label { color: var(--ink-soft); font-size: 12px; }
 .contact-form input, .contact-form textarea { background: transparent; border: 0; border-bottom: 1px solid #a9c2ce; color: var(--ink); display: block; font: 16px var(--serif); margin-top: 8px; outline: none; padding: 10px 0; resize: vertical; width: 100%; }
 .form-note { color: #006bb3; font-size: 13px; }
-.insurance-content { margin-top: 42px; }
-.insurers { align-content: center; display: grid; gap: 15px; grid-template-columns: repeat(3,1fr); }
-.insurers span { border-bottom: 1px solid var(--line); font: 18px var(--serif); padding: 15px 0; }
-.insurers small { color: #006bb3; font: 10px var(--sans); margin-left: 6px; }
+.insurance-content { display: block; margin-top: 0; }
+.insurance h2 { font-size: clamp(36px, 4vw, 52px); line-height: 1.08; margin: 0; max-width: 520px; }
+.insurers-grid { display: grid; gap: 0 48px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 34px; }
+.insurer { align-items: baseline; border-bottom: 1px solid var(--line); display: flex; gap: 20px; padding: 16px 0; }
+.insurer-code { color: var(--accent); flex: 0 0 3ch; font: 600 19px/1.4 var(--sans); font-variant-numeric: tabular-nums; }
+.insurer-name { color: var(--ink-soft); font: 18px/1.4 var(--serif); }
 
 footer {
   background: var(--reference-dark); 
@@ -803,7 +805,9 @@ body { background: #fff; margin: 0; }
   .schedule span, .schedule strong { font-size: 19px; }
   .schedule-columns { gap: 28px; grid-template-columns: 1fr; margin-left: 0; padding: 28px 22px; width: auto; }
   .schedule-clinic h3 { font-size: 21px; }
-  .insurers { grid-template-columns: repeat(2,1fr); }
+  .insurance h2 { font-size: 36px; }
+  .insurers-grid { grid-template-columns: 1fr; margin-top: 24px; }
+  .insurer { gap: 16px; padding: 14px 0; }
   .insurance {padding-bottom: 60px;}
   footer { align-items: flex-start; grid-template-columns: 1fr; gap: 20px; justify-items: flex-start; }
   footer p:nth-of-type(2) { justify-self: start; text-align: left; }

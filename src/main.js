@@ -80,8 +80,8 @@ document.querySelector('#app').innerHTML = `
             <a class="address" href="https://maps.google.com/?q=Tuřanská+12,+Brno" target="_blank" rel="noreferrer">
               Tuřanská 12, Brno 620 00 
             </a>
-            <a class="contact-detail" href="tel:#">Tel.: </a>
-            <a class="contact-detail" href="mailto:#">Email: </a>
+            <a class="contact-detail" href="tel:+420734152545">Tel.:  +420734152545</a>
+            <a class="contact-detail" href="mailto:info@prahjm.cz">Email: info@prahjm.cz</a>
           </div>
         </div>
       </div>
@@ -103,13 +103,14 @@ document.querySelector('#app').innerHTML = `
     <section class="insurance section-wrap" id="pojistovny">
       <div class="insurance-content">
         <h2>Smluvní<br /><em>zdravotní pojišťovny.</em></h2>
-        <div class="insurers" style="display: none;">
-          <span>VZP <small>111</small></span>
-          <span>ČPZP <small>205</small></span>
-          <span>VOZP <small>201</small></span>
-          <span>ZP MV ČR <small>211</small></span>
-          <span>OZP <small>207</small></span>
-          <span>RBP <small>213</small></span>
+
+        <div class="insurers-grid">
+          <div class="insurer"><span class="insurer-code">111</span><span class="insurer-name">Všeobecná zdravotní pojišťovna České republiky</span></div>
+          <div class="insurer"><span class="insurer-code">205</span><span class="insurer-name">Česká průmyslová zdravotní pojišťovna</span></div>
+          <div class="insurer"><span class="insurer-code">201</span><span class="insurer-name">Vojenská zdravotní pojišťovna České republiky</span></div>
+          <div class="insurer"><span class="insurer-code">211</span><span class="insurer-name">Zdravotní pojišťovna ministerstva vnitra České republiky</span></div>
+          <div class="insurer"><span class="insurer-code">207</span><span class="insurer-name">Oborová zdravotní pojišťovna zaměstnanců bank, pojišťoven a stavebnictví</span></div>
+          <div class="insurer"><span class="insurer-code">213</span><span class="insurer-name">RBP, zdravotní pojišťovna</span></div>
         </div>
       </div>
     </section>
